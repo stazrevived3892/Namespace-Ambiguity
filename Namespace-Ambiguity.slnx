@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Namespace-Ambiguity/Namespace-Ambiguity.vcxproj" Id="e27c31aa-9542-4349-9973-895ee85e6a75" />
+</Solution>
